@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Travels - Your Perfect Vacation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --yacht-teal: #6fb1b3;
+            --yacht-dark: #0a2d2e;
+        }
+
+        body { font-family: 'Montserrat', sans-serif; color: #444; overflow-x: hidden; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.2)), url('https://images.pexels.com/photos/36870821/pexels-photo-36870821.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .text-teal-yacht { color: var(--yacht-teal); }
+        .bg-teal-yacht { background-color: var(--yacht-teal); }
+        
+        /* Navbar Sticky Effect */
+        .nav-scrolled {
+            background-color: rgba(10, 45, 46, 0.95);
+            padding: 1rem 2.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <nav id="main-nav" class="fixed top-0 left-0 w-full z-50 p-6 px-10 flex justify-between items-center transition-all duration-300 text-white">
+        <div class="text-xl font-bold italic tracking-tighter">
+            HOLIDAY <span class="font-light">TRAVELS</span>
+        </div>
+        <div class="hidden md:flex gap-10 text-xs uppercase tracking-widest font-semibold">
+            <a href="#about" class="hover:text-teal-300 transition">About</a>
+            <a href="#routes" class="hover:text-teal-300 transition">Routes</a>
+            <a href="#gallery" class="hover:text-teal-300 transition">Gallery</a>
+            <a href="#contact" class="hover:text-teal-300 transition">Contact</a>
+            <a href="#" class="hover:text-teal-300"><i class="fas fa-search text-sm"></i></a>
+        </div>
+        <div class="md:hidden text-2xl cursor-pointer">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="hero-bg min-h-screen flex flex-col justify-center text-white px-10 md:px-24">
+        <div class="max-w-4xl mt-20">
+            <h1 class="text-5xl md:text-7xl mb-6 leading-tight">Let's Plan Your <br>Next Vacation!</h1>
+            <p class="text-lg md:text-xl mb-10 opacity-90 max-w-xl">Kami membantu Anda merencanakan perjalanan impian dengan detail yang sempurna. Dari pantai yang tenang hingga petualangan kota, tim kami siap memberikan pengalaman yang tak terlupakan. </p>
+
+            <div class="flex flex-col md:flex-row gap-0 max-w-md shadow-2xl">
+                <input type="text" placeholder="+62 (___) ___ - __ - __" class="flex-1 bg-white/20 backdrop-blur-md border border-white/30 p-5 outline-none focus:bg-white/30 text-white placeholder-white/70 transition">
+                <button class="bg-orange-500 hover:bg-orange-600 text-white px-10 py-5 font-bold uppercase text-sm tracking-widest transition">Pesan Sekarang</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+        <h2 class="text-5xl text-teal-yacht">Your Luxury Vacation</h2>
+        <div class="text-base leading-relaxed text-gray-500 space-y-6">
+            <p>Nikmati fasilitas kelas dunia dan penginapan eksklusif di destinasi paling bergengsi.</p>
+            <p> Kami mengurasi setiap aspek perjalanan Anda agar sesuai dengan standar kenyamanan tertinggi.</p>
+        </div>
+    </section>
+
+    <section class="px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 pb-32">
+        <div class="overflow-hidden rounded-sm shadow-lg group">
+            <img src="https://images.pexels.com/photos/2598663/pexels-photo-2598663.jpeg" class="w-full h-80 object-cover group-hover:scale-110 transition duration-700">
+        </div>
+        <div class="overflow-hidden rounded-sm shadow-lg group">
+            <img src="https://images.pexels.com/photos/29212679/pexels-photo-29212679.jpeg" class="w-full h-80 object-cover group-hover:scale-110 transition duration-700">
+        </div>
+        <div class="overflow-hidden rounded-sm shadow-lg group">
+            <img src="https://images.pexels.com/photos/28408479/pexels-photo-28408479.jpeg" class="w-full h-80 object-cover group-hover:scale-110 transition duration-700">
+        </div>
+    </section>
+
+    <section id="routes" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-5xl text-teal-yacht mb-16">Rute Perjalanan</h2>
+            <div class="grid md:grid-cols-2 gap-16 bg-white p-8 md:p-16 rounded-xl shadow-sm border border-gray-100">
+                <div class="space-y-8">
+                    <div class="flex gap-6 border-b border-gray-100 pb-6 items-center">
+                        <span class="font-bold text-teal-yacht text-xl">01</span> 
+                        <span class="text-gray-600 font-medium italic">Kunjungan ke Pulau Idushi yang eksotis</span>
+                    </div>
+                    <div class="flex gap-6 border-b border-gray-100 pb-6 items-center">
+                        <span class="font-bold text-teal-yacht text-xl">02</span> 
+                        <span class="text-gray-600 font-medium italic">Resort mewah di Nika Island Spa 5*</span>
+                    </div>
+                    <div class="flex gap-6 border-b border-gray-100 pb-6 items-center">
+                        <span class="font-bold text-teal-yacht text-xl">03</span> 
+                        <span class="text-gray-600 font-medium italic">Menjelajahi keindahan Pulau Rasdhoo</span>
+                    </div>
+                    <button class="flex items-center gap-3 text-orange-500 font-bold uppercase text-xs tracking-[0.2em] mt-10 hover:gap-5 transition-all">
+                        Unduh Program Lengkap PDF <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="relative group">
+                    <div class="absolute inset-0 bg-teal-500/10 rounded-full scale-110 group-hover:scale-125 transition duration-700"></div>
+                    <img src="https://images.pexels.com/photos/3331064/pexels-photo-3331064.jpeg" class="relative z-10 w-full aspect-square object-cover rounded-full border-8 border-white shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-32 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl text-teal-yacht">Galeri Foto</h2>
+            <p class="text-gray-400 mt-4 uppercase tracking-widest text-xs">Melihat kemewahan dari dekat</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4">
+            <img src="https://images.pexels.com/photos/33049899/pexels-photo-33049899.jpeg" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition duration-500 cursor-pointer">
+            <img src="https://images.pexels.com/photos/28408340/pexels-photo-28408340.jpeg" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition duration-500 cursor-pointer">
+            <img src="https://images.pexels.com/photos/9394312/pexels-photo-9394312.jpeg" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition duration-500 cursor-pointer">
+        </div>
+    </section>
+
+    <section id="contact" class="relative py-40 px-6 flex justify-center items-center">
+        <img src="https://images.unsplash.com/photo-1506929113674-bf926a7e584f?auto=format&fit=crop&w=1350&q=80" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-teal-950/70"></div>
+
+        <div class="relative z-10 w-full max-w-xl bg-white/5 backdrop-blur-xl p-12 rounded shadow-2xl border border-white/10">
+            <h2 class="text-white text-4xl mb-10 serif italic">Ada Pertanyaan?</h2>
+            <form class="space-y-6">
+                <input type="text" placeholder="Nama Lengkap" class="w-full p-4 bg-white/10 text-white placeholder-white/60 outline-none border-b border-white/20 focus:border-orange-400 transition">
+                <input type="email" placeholder="Alamat Email" class="w-full p-4 bg-white/10 text-white placeholder-white/60 outline-none border-b border-white/20 focus:border-orange-400 transition">
+                <textarea placeholder="Pesan Anda" class="w-full p-4 bg-white/10 text-white placeholder-white/60 outline-none border-b border-white/20 focus:border-orange-400 transition h-32"></textarea>
+                <button class="w-full bg-orange-500 py-5 font-bold text-white uppercase tracking-widest hover:bg-orange-600 transition shadow-lg">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-neutral-950 text-white py-16 px-10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center opacity-60">
+            <div class="italic font-bold text-lg mb-8 md:mb-0">HOLIDAY TRAVELS</div>
+            <div class="flex gap-12 text-[10px] uppercase tracking-widest">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#routes" class="hover:text-white transition">Routes</a>
+                <a href="#gallery" class="hover:text-white transition">Gallery</a>
+            </div>
+            <div class="flex gap-6 mt-8 md:mt-0 text-lg">
+                <i class="fab fa-instagram hover:text-orange-400 cursor-pointer"></i>
+                <i class="fab fa-facebook hover:text-orange-400 cursor-pointer"></i>
+                <i class="fab fa-youtube hover:text-orange-400 cursor-pointer"></i>
+            </div>
+        </div>
+        <div class="text-center mt-12 text-[10px] opacity-30">
+            © 2026 Yacht Cruise Maldives Luxury. Semua Hak Dilindungi.
+        </div>
+    </footer>
+
+    <a href="#" class="fixed bottom-10 right-10 w-12 h-12 bg-orange-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition z-50">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+        });
+    </script>
+
+</body>
+</html>
